@@ -1,4 +1,3 @@
-return { 
-niri_oli
-
+return {
+    "niri_oli"
 }
